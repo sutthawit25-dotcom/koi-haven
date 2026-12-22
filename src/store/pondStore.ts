@@ -44,7 +44,7 @@ const guess = (): Quality => {
 }
 export const DEFAULTS: Settings = {
   quality: guess(), autoQuality: true, fpsCap: 60,
-  fishCount: 16, speed: 1, wind: 0.4, brightness: 1, waves: 0.5, volume: 0.6,
+  fishCount: 16, speed: 1, wind: 0.4, brightness: 1, waves: 0.5, volume: 0.2,
   waterFx: true, shadows: true, reflections: true, particles: true,
   channels: { fall: true, stream: true, birds: true, wind: true, rain: true },
   timeMode: 'morning', autoTime: false, weather: 'clear', tap: 'feed',

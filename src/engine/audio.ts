@@ -14,7 +14,7 @@ class PondAudio {
   private timer = 0
   private next = { bird: 0, burble: 0, lap: 0, drip: 0, cricket: 0 }
   private channels: Record<Channel, boolean> = { fall: true, stream: true, birds: true, wind: true, rain: true }
-  private volume = 0.6
+  private volume = 0.2
   on = false
 
   get available() { return typeof window !== 'undefined' && ('AudioContext' in window) }
